@@ -5,6 +5,7 @@
 [![Marketplace](https://img.shields.io/badge/Marketplace-HA%202026.11+-41BDF5.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=DonTranQuiL&repository=grok-bot-ha&category=integration)
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://hacs.xyz/)
 [![Home Assistant](https://img.shields.io/badge/Home%20Assistant-2026.1+-blue.svg)](https://www.home-assistant.io/)
+[![CodeQL](https://github.com/DonTranQuiL/grok-bot-ha/actions/workflows/codeql.yml/badge.svg)](https://github.com/DonTranQuiL/grok-bot-ha/actions/workflows/codeql.yml)
 [![Discord](https://img.shields.io/badge/Discord-join%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/qaHPTTKHae)
 [![Liberapay patrons](https://img.shields.io/liberapay/patrons/Malosaaa.svg?logo=liberapay)](https://liberapay.com/Malosaaa/donate)
 
@@ -668,7 +669,9 @@ The integration, the card and the setup prompt are in English and Dutch; they fo
 * Trusted access is off by default, needs an explicit confirmation, works only for fix requests while its switch is on, and only restarts after a passing config check. *Always on* has to be chosen explicitly and keeps a warning repair open.
 * Only https webhook URLs are accepted.
 * The integration does not watch Home Assistant's logger or forward other integrations' log records. Its own events are never forwarded, so it can't loop.
-* Found a security problem? Please open an [issue](https://github.com/DonTranQuiL/grok-bot-ha/issues) without secrets, webhook URLs or tokens in it.
+* **Automated security scanning:** Continuously scanned on every commit, pull request, and weekly schedule with [GitHub CodeQL](https://github.com/DonTranQuiL/grok-bot-ha/actions/workflows/codeql.yml) and **Dependabot** vulnerability alerts.
+* **No telemetry or tracking:** The integration does not collect analytics or phone home — it only communicates with your local Home Assistant instance and the Grok Bot webhook URL you configure.
+* **Responsible disclosure:** Private vulnerability reporting is enabled. See [SECURITY.md](https://github.com/DonTranQuiL/grok-bot-ha/security/policy) to report a security issue privately (never include secrets, webhook URLs, or tokens in public issues).
 
 ## Limitations
 
