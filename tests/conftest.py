@@ -64,3 +64,13 @@ async def setup_entry(hass, **options):
     assert await hass.config_entries.async_setup(entry.entry_id)
     await hass.async_block_till_done()
     return entry
+
+
+@pytest.fixture(autouse=True, scope="session")
+def mock_bluetooth_adapters():
+    """Skip Bluetooth adapter mocking (this integration does not use Bluetooth).
+
+    habluetooth 10 removed util.recover_adapter, which the
+    pytest-homeassistant-custom-component fixture still patches.
+    """
+    return
